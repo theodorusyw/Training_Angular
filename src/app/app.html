@@ -29,13 +29,12 @@
     <fieldset>
       <legend>Academic Information</legend>
       <label for="degree">Degree</label>
-      <input
-        id="degree"
-        name="degree"
-        type="text"
-        placeholder="Enter degree"
-        [(ngModel)]="degree"
-      />
+      <select id="degree" name="degree" [(ngModel)]="degree">
+        <option value="">Select degree</option>
+        <option value="Master of Business Administration">
+          Master of Business Administration
+        </option>
+      </select>
 
       <label for="studentId">Student ID</label>
       <input
